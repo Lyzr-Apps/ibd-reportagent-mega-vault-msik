@@ -1,0 +1,56 @@
+{
+  "agent_name": "Research Report Coordinator",
+  "agent_id": "6995d4226f5432d05193e57c",
+  "description": "Coordinates three sub-agents to produce structured, citation-backed IBD research reports. Routes queries to document retrieval and market intelligence agents, then passes aggregated context to the synthesis agent.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_title": "string",
+    "report_date": "string",
+    "report_type": "string",
+    "ticker_or_sector": "string",
+    "executive_summary": "string",
+    "business_overview": "string",
+    "recent_catalysts": "string",
+    "kpis_comparables": "string",
+    "risks_open_questions": "string",
+    "sources_citations": [
+      {
+        "number": "number",
+        "source": "string",
+        "url": "string"
+      }
+    ],
+    "analytical_angle": "string",
+    "confidence_level": "string"
+  },
+  "example_response": {
+    "report_title": "Full report title",
+    "report_date": "Report generation date",
+    "report_type": "Company or Industry report",
+    "ticker_or_sector": "Company ticker or sector name",
+    "executive_summary": "Executive summary section",
+    "business_overview": "Business overview section",
+    "recent_catalysts": "Recent catalysts and news section",
+    "kpis_comparables": "KPIs and comparable set section",
+    "risks_open_questions": "Risks and open questions section",
+    "sources_citations": [
+      {
+        "number": 0,
+        "source": "sample string",
+        "url": "sample string"
+      }
+    ],
+    "analytical_angle": "The analytical angle used if any",
+    "confidence_level": "Overall confidence in report quality based on available data"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "agent_name": "Market Intelligence Agent",
+  "agent_id": "6995d40b4ceab2f8e142b82e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "company_or_industry": "string",
+    "recent_news": "array<{headline: string, source: string, date: string, summary: string}>",
+    "market_data": "string",
+    "analyst_consensus": "string",
+    "competitive_landscape": "string",
+    "sector_trends": "string",
+    "catalysts_and_risks": "string",
+    "sources": "array<{name: string, url: string}>"
+  }
+}

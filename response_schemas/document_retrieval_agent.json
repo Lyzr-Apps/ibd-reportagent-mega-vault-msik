@@ -1,0 +1,16 @@
+{
+  "agent_name": "Document Retrieval Agent",
+  "agent_id": "6995d40a795c5006ef214f59",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "6995d3d6e12ce168202c0068",
+  "schema": {
+    "query_summary": "string",
+    "documents_found": "number",
+    "excerpts": "array<{source: string, content: string, relevance: string, category: string}>",
+    "financial_data": "string",
+    "key_findings": "string"
+  }
+}

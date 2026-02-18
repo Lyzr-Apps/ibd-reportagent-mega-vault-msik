@@ -1,0 +1,23 @@
+{
+  "agent_name": "Research Report Coordinator",
+  "agent_id": "6995d4226f5432d05193e57c",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "is_manager": true,
+  "managed_agents": ["Document Retrieval Agent", "Market Intelligence Agent", "Report Synthesis Agent"],
+  "schema": {
+    "report_title": "string",
+    "report_date": "string",
+    "report_type": "string",
+    "ticker_or_sector": "string",
+    "executive_summary": "string",
+    "business_overview": "string",
+    "recent_catalysts": "string",
+    "kpis_comparables": "string",
+    "risks_open_questions": "string",
+    "sources_citations": "array<{number: number, source: string, url: string}>",
+    "analytical_angle": "string",
+    "confidence_level": "string"
+  }
+}
